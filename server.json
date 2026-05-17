@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.oldcarsdata/mcp",
+  "title": "Old Cars Data",
+  "description": "Collector-car auction history, live listings, bid trails, and market statistics for AI agents.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/pinecreeklabs/oldcarsdata-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.oldcarsdata.com/mcp"
+    }
+  ]
+}
