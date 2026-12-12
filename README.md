@@ -1,6 +1,6 @@
 # Old Cars Data MCP Server
 
-Old Cars Data exposes collector-car auction history, live listings, bid trails, and market statistics through a remote Model Context Protocol (MCP) server.
+Old Cars Data exposes collector-car auction history, live auctions, dealer classifieds, bid trails, and market statistics through a remote Model Context Protocol (MCP) server.
 
 ## Remote Server
 
@@ -18,6 +18,7 @@ Old Cars Data supports OAuth-based authentication for compatible MCP clients. De
 
 - Completed collector-car auction results
 - Live auction listings
+- Classified listings and asking prices
 - Bid history
 - Vehicle makes and models
 - Pricing statistics and market trends
@@ -37,3 +38,10 @@ This repository contains the `server.json` manifest used to publish Old Cars Dat
 ```text
 com.oldcarsdata/mcp
 ```
+
+## Example questions
+
+- Which Porsche 911s sold at auction? Group prices by currency and exclude unmet reserves.
+- Compare current dealer asking prices with reported auction sales for a Ford Mustang. Show the two groups separately.
+
+[Tools and setup](https://oldcarsdata.com/docs/mcp) · [Source coverage](https://oldcarsdata.com/docs/sources)
